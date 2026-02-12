@@ -1,5 +1,4 @@
-﻿# Portão-autom-tico
-# Port-o-autom-tico
+﻿# Portão-automatico
 🔐 Sistema de Reconhecimento Facial com MediaPipe + Embeddings + WhatsApp Alert
 
 Este projeto implementa um sistema completo de reconhecimento facial local, utilizando:
@@ -42,3 +41,4 @@ Se a menor distância for menor que o limiar, o usuário é reconhecido
 Se o rosto permanecer estável por 1 segundo → envia mensagem no WhatsApp
 
 Exibe retângulo, nome, distância e status no vídeo
+
